@@ -1,6 +1,5 @@
 The _Ouvroir de littérature potentielle_ (Workshop for Potential Literature) is an organization pledged to discovering literature which exists, as it were "in  potential"  
-One of its founding members [Raymond Queneau] 
-
+One of its founding members [Raymond Queneau] one of the pioneers of the [choose-your-own-adventure] style stories
 
 **External Links** 
   
