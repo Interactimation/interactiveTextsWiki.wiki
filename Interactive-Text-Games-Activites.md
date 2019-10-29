@@ -16,14 +16,16 @@
 * 	This generally ends with a completely different sentence
 
 ## Decision Tree:
+*	A tree is created where each decision lead to a different branch and different decisions
+* 	Is the base format for a choose your own adventure story
 
 ![Decision Tree][tree]
 
-[tree]: https://www.catster.com/wp-content/uploads/2015/06/4d7b24e783483f4092e303c48d1a7953.png "Decision Tree"
+[tree]: http://thedoghousediaries.com/dhdcomics/2014-09-17.png "Decision Tree"
+***
 
 
-*	A tree is created where each decision lead to a different branch and different decisions
-* 	Is the base format for a choose your own adventure story
+
 
 
 ## Memes:
