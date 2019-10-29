@@ -1,4 +1,4 @@
-# There are Many Games or Activities that Involve Interactive Text 
+#Games or Activities that Involve Interactive Text 
 
 ## Exquisite Corpse:
 *  	One person writes a part of a story and it is continued by another person and another until it 			 
