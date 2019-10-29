@@ -9,15 +9,26 @@
 ## The Telephone Game:
 ![telephone game][phone]
 
-[phone]: https://miro.medium.com/max/597/1*zqaB1oBasJFpJ2xAG94IWg.jpeg "Phone"
+[phone]: https://miro.medium.com/max/597/1*zqaB1oBasJFpJ2xAG94IWg.jpeg "Telephone Game"
 
 * 	One person tells another person a sentence or phrase  
 * 	This sentence is passed, one person at a time, through a group of people 
 * 	This generally ends with a completely different sentence
 
 ## Decision Tree:
+
+<img alt="decision tree" title="Decision Tree" width="40%" align="left" src="https://www.catster.com/wp-content/uploads/2015/06/4d7b24e783483f4092e303c48d1a7953.png"> 
+
+[tree]: https://www.catster.com/wp-content/uploads/2015/06/4d7b24e783483f4092e303c48d1a7953.png "Decision Tree"
+</br>
+</br>
+</br>
+
 * 	A tree is created where each decision lead to a different branch and different decisions
 * 	Is the base format for a choose your own adventure story
+</b>  
+
+
 
 ## Memes:
 * 	A picture and a quote that you would not expect to see together but generally make sense together to form a new 
