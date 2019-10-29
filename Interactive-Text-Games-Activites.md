@@ -17,17 +17,13 @@
 
 ## Decision Tree:
 
-<img alt="decision tree" title="Decision Tree" width="40%" align="left" src="https://www.catster.com/wp-content/uploads/2015/06/4d7b24e783483f4092e303c48d1a7953.png"> 
+![Decision Tree][tree]
 
 [tree]: https://www.catster.com/wp-content/uploads/2015/06/4d7b24e783483f4092e303c48d1a7953.png "Decision Tree"
-</br>
-</br>
-</br>
 
-* 	A tree is created where each decision lead to a different branch and different decisions
+
+*	A tree is created where each decision lead to a different branch and different decisions
 * 	Is the base format for a choose your own adventure story
-</b>  
-
 
 
 ## Memes:
