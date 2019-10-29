@@ -7,8 +7,9 @@
 * 	Can also be done with poems
 
 ## The Telephone Game:
-<img alt="telephone game" title="Logo" width="20%" align="right" src="https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj3icCrp8LlAhVSiOAKHUSdBbsQjRx6BAgBEAQ&url=https%3A%2F%2Fmedium.com%2F%40ArmKaleka%2Fthe-telephone-game-is-ripping-the-fabric-of-our-society-apart-f4d853092067&psig=AOvVaw25zM5lLLp5gvhKmeVYP-qj&ust=1572467302300937">
-[Phone](http://interactimation.com)
+![telephone game][phone]
+
+[phone]: https://miro.medium.com/max/597/1*zqaB1oBasJFpJ2xAG94IWg.jpeg "Phone"
 
 * 	One person tells another person a sentence or phrase  
 * 	This sentence is passed, one person at a time, through a group of people 
