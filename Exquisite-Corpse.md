@@ -1,3 +1,4 @@
+# Exquisite Corpse
 **Exquisite Corpse** is a writing game in which a group of people each write a section of a story without knowing what the rest of the story is. One person starts the story, then conceals all but the last sentence of what they wrote before passing it to the next, and they do the same when they are finished. Once the last person is finished, the full, typically nonsensical, story is revealed.
 
 The purpose of making an exquisite corpse is not to create a good, coherent story, but to get the creative juices flowing and possibly find inspiration. It can also just be fun to see the absurdity of the final product.
