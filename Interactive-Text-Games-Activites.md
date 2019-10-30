@@ -1,6 +1,6 @@
 # Games or Activities that Involve Interactive Text 
 
-## Exquisite Corpse:
+## [[Exquisite Corpse]]:
 *  	One person writes a part of a story and it is continued by another person and another until it 			 
         feels finished
 * 	The resulting story is one that no one person would have come up with
