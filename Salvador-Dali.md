@@ -1,1 +1,1 @@
-test
+Salvador Dali was a Spanish Surrealist artist born in 1904. He was known for using the Critical Paranoia method to help with his artistic projects. He is mostly well known for his painting _The Persistence of Memory_.
