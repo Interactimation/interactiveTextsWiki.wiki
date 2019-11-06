@@ -1,4 +1,7 @@
 # Bandersnatch
+![Bander][Snatch]
+
+[Snatch]: https://ksassets.timeincuk.net/wp/uploads/sites/55/2018/12/bm-1220x775.png "Bander"
 
 * Black Mirror: Bandersnatch is a 2018 interactive film in the science fiction anthology series Black Mirror
 
