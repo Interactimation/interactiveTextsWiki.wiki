@@ -17,3 +17,6 @@
 * Any lines from a sonnet can be combined with any from the nine others
 
 * Allows for 1014 (= 100,000,000,000,000) different poems
+
+Find out more about A Hundred Thousand Billion Poems:
+https://en.wikipedia.org/wiki/Hundred_Thousand_Billion_Poems
