@@ -17,5 +17,5 @@ For more information on the lawsuit:
 https://github.com/Interactimation/interactiveTextsWiki/wiki/Chooseco-(Choose-Your-Own-Adventure)-vs-Netflix
 
 For more information on Choose Your Own Adventure Stories:
-
+https://github.com/Interactimation/interactiveTextsWiki/wiki/Choose-Your-Own-Adventure-Stories
 
