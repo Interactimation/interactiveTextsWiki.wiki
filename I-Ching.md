@@ -4,5 +4,6 @@ another way to use the I Ching is to take some coins flip them by using an [algo
 meaning of the coins
 
 
-**EXTERNAL LINKS**
-[Try I Ching] (https://www.eclecticenergies.com/iching/virtualcoins)
+**EXTERNAL LINKS** 
+
+[Try I Ching](https://www.eclecticenergies.com/iching/virtualcoins)
