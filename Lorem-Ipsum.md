@@ -1,2 +1,2 @@
 **What is Lorem Ipusum?**  
-Ever since the 1500's, [Lorem Ipsum](https://www.lipsum.com/) has been as dummy text used to be filled in by the print and newspaper industry. People use this text to test the layout of a paper or article in order to be sure that is is easy to read.
+Ever since the 1500's, [Lorem Ipsum](https://www.lipsum.com/) has been a dummy text used to be filled in by the print and newspaper industry. People use this text to test the layout of a paper or article in order to be sure that is is easy to read.
