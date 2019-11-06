@@ -13,9 +13,9 @@
 
 * Chooseco, the company founded by R. A. Montgomery to republish the Choose Your Own Adventure book series, filed a lawsuit against Netflix for trademark infringement by use of the phrase "choose your own adventure" in Bandersnatch
 
-For more information on the lawsuit:
+### For more information on the lawsuit:
 https://github.com/Interactimation/interactiveTextsWiki/wiki/Chooseco-(Choose-Your-Own-Adventure)-vs-Netflix
 
-For more information on Choose Your Own Adventure Stories:
+### For more information on Choose Your Own Adventure Stories:
 https://github.com/Interactimation/interactiveTextsWiki/wiki/Choose-Your-Own-Adventure-Stories
 
