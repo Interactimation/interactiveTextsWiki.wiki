@@ -7,5 +7,5 @@ A writer might follow an [algorithm]() -an example being the [N+7](https://poets
 
 [AI](https://www.wired.co.uk/article/reuters-artificial-intelligence-journalism-newsroom-ai-lynx-insight) (artificial intelligence) takes the process entirely out of human hands, creating texts written to a formula -an example being news stories on markets, weather and similar subjects 
 
-**EXTERNAL LINKS**
+**EXTERNAL LINKS**  
 [Why you should care about generative text](https://hackernoon.com/why-you-should-care-about-generative-text-52496cb74beb)
