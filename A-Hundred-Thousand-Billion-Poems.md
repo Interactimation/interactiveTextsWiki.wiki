@@ -1,5 +1,9 @@
 # __A Hundred Thousand Billion Poems__
 
+![Poems][lotapoems]
+
+[lotapoems]: https://asukane.files.wordpress.com/2014/05/tumblr_kyf5lx5hwc1qb03ezo1_500.jpg "Poems"
+
 * Is also known as _One hundred million million poems_
 
 * The original French title: _Cent mille milliards de poèmes_
