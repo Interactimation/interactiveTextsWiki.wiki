@@ -1,1 +1,2 @@
-Salvador Dali was a Spanish Surrealist artist born in 1904. He was known for using the Critical Paranoia method to help with his artistic projects. He is mostly well known for his painting _The Persistence of Memory_.
+
+Salvador Dali, in full, his name is Salvador Domingo Felipe Jacinto Dali I Domenech, Marquis of Dalida Pubol. He is a Spanish artist and surrealist icon. He is best known for his painting of melting clocks. Salvador Dali was born on May 11, 1904, in Figueres, Spain. From an early age, Dali was encouraged to practice his art skills. His brother was also named Salvador, died as a toddler when he was only nine months before Dali was born. His parents told Deli he was the reincarnation of his older brother, which Dali also came to believe. 
