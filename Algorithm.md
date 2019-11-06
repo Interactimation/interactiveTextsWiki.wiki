@@ -1,0 +1,1 @@
+A multi-step process of known events, that can lead to unknown results. Used in a variety of fields, however in Interactive Texts, it allows for the creation of brand new sentences that haven't been seen before as seen in [Generated Texts](). An example would be this [Unique Disease Generator](http://quilted-larch.glitch.me/).
