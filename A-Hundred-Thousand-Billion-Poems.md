@@ -1,1 +1,15 @@
-# A Hundred Thousand Billion Poems
+# __A Hundred Thousand Billion Poems__
+
+* Is also known as _One hundred million million poems_
+
+* The original French title: _Cent mille milliards de poèmes_
+
+* It is a book by Raymond Queneau
+
+* The book is a set of ten sonnets printed on card with each line on a separate strip
+
+* All ten sonnets have not just the same rhyme scheme but the same rhyme sounds
+
+* Any lines from a sonnet can be combined with any from the nine others
+
+* Allows for 1014 (= 100,000,000,000,000) different poems
