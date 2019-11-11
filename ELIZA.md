@@ -2,4 +2,5 @@ ELIZA was one of the first natural language processing computer program created 
 Many academics believed that ELIZA would be able to positively influence people, mostly suffering from phycological issues and that it could help doctors working on such patients' treatments. ELIZA is capable of engaging in discourse, it could not converse with real understanding. However early users thought ELIZA was a human. As such, ELIZA was one of the first chatterbots and one of the first programs capable of attempting the Turing Test.
 
 **Eliza, the Rogerian Therapist** - http://psych.fullerton.edu/mbirnbaum/psych101/Eliza.htm
+
 **Joseph Weizenbaum** - https://en.wikipedia.org/wiki/Joseph_Weizenbaum
