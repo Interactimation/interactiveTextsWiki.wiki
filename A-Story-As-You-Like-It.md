@@ -5,7 +5,7 @@ The choices are mapped out in a decision tree [here](shorturl.at/qvBOT)
 
 
 
-**External Links**
-[Choose your own adventure link](https://github.com/Interactimation/interactiveTextsWiki/wiki/Choose-Your-Own-Adventure-Stories)  
-Decision Trees link  
+**External Links**  
+[[Choose Your Own Adventure Stories]]  
+[[Decision Trees]]  
 interactive texts link  
