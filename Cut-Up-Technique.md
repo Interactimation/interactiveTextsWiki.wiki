@@ -4,4 +4,4 @@ Cut ups can be created in various ways but the basic premise is to take one or m
 
 External Links:
 
-[How to Jumpstart Your Creative Process with William S. Burroughs’ Cut-Up Technique](http://www.openculture.com/2016/07/how-to-jumpstart-your-creative-process-with-william-s-burroughs-cut-up-technique.html")
+[How to Jumpstart Your Creative Process with William S. Burroughs’ Cut-Up Technique](http://www.openculture.com/2016/07/how-to-jumpstart-your-creative-process-with-william-s-burroughs-cut-up-technique.html)
