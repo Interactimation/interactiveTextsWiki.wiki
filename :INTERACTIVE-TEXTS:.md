@@ -26,7 +26,9 @@
 
 [Choose Your Own Adventure](https://github.com/Interactimation/interactiveTextsWiki/wiki/Choose-Your-Own-Adventure-Stories)
 
+* Wikis
 
+[Creating a Wiki](https://github.com/Interactimation/interactiveTextsWiki/wiki/Creating-a-Wiki)
 
 
 
